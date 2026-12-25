@@ -1,9 +1,9 @@
 <p align="center">
   <a href="https://locnguyen1207.vercel.app/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/neofetch_dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/neofetch_light.svg" />
-      <img alt="NgLoc1207 — Fake Dev Neofetch Profile" src="./assets/neofetch_dark.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/neofetch_dark_v2.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/neofetch_light_v2.svg" />
+      <img alt="NgLoc1207 — Fake Dev Neofetch Profile" src="./assets/neofetch_dark_v2.svg" width="100%" />
     </picture>
   </a>
 </p>
