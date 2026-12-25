@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="overlayGrad" x1="0" y1="0" x2="0" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0.72"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <clipPath id="roundClip">
+      <rect width="1200" height="230" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#roundClip)">
+    <rect width="1200" height="230" fill="url(#bgGrad)"/>
+    <rect width="1200" height="230" fill="url(#grid)"/>
+    <rect width="1200" height="230" fill="url(#overlayGrad)"/>
+
+    <!-- Decorative tech glows -->
+    <circle cx="160" cy="40" r="140" fill="#38bdf8" fill-opacity="0.22"/>
+    <circle cx="1040" cy="190" r="160" fill="#f472b6" fill-opacity="0.18"/>
+
+    <!-- Top-left macOS traffic dots -->
+    <circle cx="34" cy="28" r="6" fill="#ff5f56"/>
+    <circle cx="54" cy="28" r="6" fill="#ffbd2e"/>
+    <circle cx="74" cy="28" r="6" fill="#27c93f"/>
+
+    <!-- Top-right badge -->
+    <rect x="1012" y="16" width="164" height="26" rx="13" fill="#0f172a" fill-opacity="0.55" stroke="#38bdf8" stroke-opacity="0.55"/>
+    <circle cx="1028" cy="29" r="4" fill="#22c55e"/>
+    <text x="1040" y="33" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700">FAKE DEV // v19.8</text>
+
+    <!-- Main Title -->
+    <text x="600" y="112" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="50" font-weight="800" letter-spacing="-0.5">Nguyễn Hữu Lộc</text>
+
+    <!-- Subtitle Pill -->
+    <rect x="330" y="132" width="540" height="34" rx="17" fill="#0f172a" fill-opacity="0.55" stroke="#ffffff" stroke-opacity="0.22"/>
+    <text x="600" y="154" text-anchor="middle" fill="#e0f2fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" font-weight="600">Fake Dev • Ctrl+C / Ctrl+V Architect • Professional Bug Creator</text>
+
+    <!-- Bottom wave accent -->
+    <path d="M0 198 Q 300 172 600 198 T 1200 198 L 1200 230 L 0 230 Z" fill="#0d1117" fill-opacity="0.88"/>
+  </g>
+</svg>
