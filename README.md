@@ -31,7 +31,7 @@
   <tr>
     <td width="50%" align="center" valign="middle">
       <a href="https://discord.com/users/1015149579689275474">
-        <img src="https://lanyard.cnrad.dev/api/1015149579689275474?theme=dark&bg=0d1117&borderRadius=10px&idleMessage=Đang%20giả%20vờ%20code%20trong%20terminal...&showDisplayName=true" alt="Discord Realtime Presence" width="100%" />
+        <img src="https://lanyard.cnrad.dev/api/1015149579689275474?theme=dark&bg=0d1117&borderRadius=10px&idleMessage=Fake%20Dev%20in%20the%20terminal...&showDisplayName=true" alt="Discord Realtime Presence" width="100%" />
       </a>
     </td>
     <td width="50%" align="center" valign="middle">
