@@ -5499,7 +5499,7 @@
 <text x="426" y="98" xml:space="preserve">
   <tspan x="426" y="98" class="key">. Role:</tspan><tspan class="dot"> ................. </tspan><tspan class="ok">Fake Dev (99% Ctrl+C &amp; Ctrl+V)</tspan>
   <tspan x="426" y="118" class="key">. Alias:</tspan><tspan class="dot"> .................... </tspan><tspan class="val">Loc Prime &#x2022; Nguy&#x1EC5;n H&#x1EEF;u L&#x1ED9;c</tspan>
-  <tspan x="426" y="138" class="key">. Uptime:</tspan><tspan id="uptime_dots" class="dot"> .................... </tspan><tspan id="uptime_val" class="val">2 years, 6 months (GMT+7)</tspan>
+  <tspan x="426" y="138" class="key">. Uptime:</tspan><tspan id="uptime_dots" class="dot"> .................... </tspan><tspan id="uptime_val" class="val">2 years, 5 months (GMT+7)</tspan>
   <tspan x="426" y="158" class="key">. Host:</tspan><tspan class="dot"> .................... </tspan><tspan class="val">Vi&#x1EC7;t Nam &#x2022; Terminal Dweller</tspan>
   <tspan x="426" y="178" class="key">. Languages:</tspan><tspan class="dot"> ............. </tspan><tspan class="val">JS, TS, C++, Python, HTML/CSS</tspan>
   <tspan x="426" y="198" class="key">. Core.Skills:</tspan><tspan class="dot"> ........... </tspan><tspan class="val">Ctrl+C, Ctrl+V, AI Prompt, F5</tspan>
@@ -5517,8 +5517,8 @@
 <text x="426" y="385" xml:space="preserve"><tspan class="hdr">GitHub Stats</tspan></text>
 <line x1="538" y1="380" x2="876" y2="380" stroke="#30363d" stroke-width="1.2"/>
 <text x="426" y="408" xml:space="preserve">
-  <tspan x="426" y="408" class="key">. Repos:</tspan><tspan id="repos_dots" class="dot"> ............. </tspan><tspan id="repos_val" class="val">6</tspan><tspan class="sep">  |  </tspan><tspan class="key">. Stars:</tspan><tspan id="stars_dots" class="dot"> ................ </tspan><tspan id="stars_val" class="val">0</tspan>
-  <tspan x="426" y="428" class="key">. Commits:</tspan><tspan id="commits_dots" class="dot"> .......... </tspan><tspan id="commits_val" class="val">69</tspan><tspan class="sep">  |  </tspan><tspan class="key">. Followers:</tspan><tspan id="followers_dots" class="dot"> ............ </tspan><tspan id="followers_val" class="ok">1</tspan>
+  <tspan x="426" y="408" class="key">. Repos:</tspan><tspan id="repos_dots" class="dot"> ............. </tspan><tspan id="repos_val" class="val">2</tspan><tspan class="sep">  |  </tspan><tspan class="key">. Stars:</tspan><tspan id="stars_dots" class="dot"> ................ </tspan><tspan id="stars_val" class="val">0</tspan>
+  <tspan x="426" y="428" class="key">. Commits:</tspan><tspan id="commits_dots" class="dot"> .......... </tspan><tspan id="commits_val" class="val">12</tspan><tspan class="sep">  |  </tspan><tspan class="key">. Followers:</tspan><tspan id="followers_dots" class="dot"> ............ </tspan><tspan id="followers_val" class="ok">0</tspan>
 </text>
 <rect x="426" y="450" width="26" height="12" rx="3" fill="#ff5f56"/>
 <rect x="458" y="450" width="26" height="12" rx="3" fill="#ffa657"/>
