@@ -15,9 +15,6 @@
   <a href="https://discord.com/users/1015149579689275474">
     <img src="https://img.shields.io/badge/Discord-locnguyen1207-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" />
   </a>
-  <a href="https://discord.gg/HcTMuu83NR">
-    <img src="https://img.shields.io/badge/Server-NPC%20C%E1%BB%A7a%20Loc-6366f1?style=flat-square&logo=discord&logoColor=white" alt="Discord Server" />
-  </a>
   <a href="https://open.spotify.com/user/31q6omqndhvfnbz3mewxqrmwgw4m">
     <img src="https://img.shields.io/badge/Spotify-Playlists-1DB954?style=flat-square&logo=spotify&logoColor=white" alt="Spotify" />
   </a>

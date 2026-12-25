@@ -1,62 +1,69 @@
-<svg xmlns="http://www.w3.org/2000/svg" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" width="985" height="530" viewBox="0 0 985 530">
+<svg xmlns="http://www.w3.org/2000/svg" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" width="985" height="472" viewBox="0 0 985 472">
 <style>
-  .ascii { fill: #c9d1d9; font-size: 13px; white-space: pre; }
+  .ascii { fill: #e6edf3; font-size: 10px; white-space: pre; }
   .hdr { fill: #58a6ff; font-size: 14px; font-weight: 700; }
   .key { fill: #ffa657; font-size: 13.5px; font-weight: 600; }
   .val { fill: #a5d6ff; font-size: 13.5px; }
   .ok  { fill: #7ee787; font-size: 13.5px; font-weight: 600; }
   .dot { fill: #484f58; font-size: 13.5px; }
-  .sep { fill: #30363d; font-size: 13.5px; }
+  .sep { fill: #484f58; font-size: 13.5px; }
 </style>
-<rect x="1" y="1" width="983" height="528" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
-<text x="26" y="42" class="ascii" xml:space="preserve">
-  <tspan x="26" y="40">==-+*%@#=-::..:.... ...     .         ...       </tspan>
-  <tspan x="26" y="56.5">:==-=+*+=-:::.........................:..:::::..</tspan>
-  <tspan x="26" y="73">::-:--=---:.:::......................-- . ..:...</tspan>
-  <tspan x="26" y="89.5">::--:---=-:-::....::::.:-::=#=:.......:.  ..:.:-</tspan>
-  <tspan x="26" y="106">:-++--=-==:=-.::..:--:.:==-*%++..::  .:........:</tspan>
-  <tspan x="26" y="122.5">--::---==-=+-:-:.....::::=:::-==.-:..:::::....:.</tspan>
-  <tspan x="26" y="139">-:...::---===--:....:--+::..-::----::.  .:......</tspan>
-  <tspan x="26" y="155.5">--.::-:---------:..:::-=:---=..:-:::-::...:--:-=</tspan>
-  <tspan x="26" y="172">:...::...::-==-=+=-=-==-..:--:::::------:..:::::</tspan>
-  <tspan x="26" y="188.5">...::-====+++=+=++-==+====+====-:::-::::-:. ....</tspan>
-  <tspan x="26" y="205">::::---==============++*++**+++++==-.  .. .-:.::</tspan>
-  <tspan x="26" y="221.5">::::::::========--=---=*++**======-... .. ....:-</tspan>
-  <tspan x="26" y="238">::::=+=+++++==+++++===-===+++++**++=-:=:......:-</tspan>
-  <tspan x="26" y="254.5">...:=++++==-------==++++++*##*++=-==--+++-...::-</tspan>
-  <tspan x="26" y="271">.::-++=====+=====---=+*+==+*%*==========+-...:-=</tspan>
-  <tspan x="26" y="287.5">:::-+++=++==========+**+=+**#*+++++======-.:-+**</tspan>
-  <tspan x="26" y="304">==-===========------+******##============-:--==+</tspan>
-  <tspan x="26" y="320.5">*##*=======-======--=+++==+##===============+++*</tspan>
-  <tspan x="26" y="337">#%########=-+#******=::::::-++*++==++++++******#</tspan>
-  <tspan x="26" y="353.5">%%%##%####--*%#####%===-..:--=##+-=+**++*#*****#</tspan>
-  <tspan x="26" y="370">%%#*************++++===-: :-==***==+****+**#***#</tspan>
-  <tspan x="26" y="386.5">**********###**#**+=-:---.=--=++++*************#</tspan>
-  <tspan x="26" y="403">=+====+==++++++++++--+##*#%#==++++**************</tspan>
-  <tspan x="26" y="419.5">-=-----:::::-=-------*#*#%%#----============+++#</tspan>
-  <tspan x="26" y="436">++==++--:-:.:--====++***%##+++=-:.-:--=========#</tspan>
-  <tspan x="26" y="452.5">++====-::-=--::::::--:=%#=--------=:--+++==++++*</tspan>
-  <tspan x="26" y="469">+=------:-======::::.:==+::::-==++=:--++=======+</tspan>
-  <tspan x="26" y="485.5">=+==+==---======::...-+-::-:::::=+=:-=++++=====+</tspan>
+<rect x="1" y="1" width="983" height="470" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<text x="26" y="38" class="ascii" xml:space="preserve">
+  <tspan x="26" y="36">ttitCG@@@@L1i;:,..,,.      .,                                 </tspan>
+  <tspan x="26" y="47.4">;ft1tfCG00L1i;:,,..,.     .,,                    ,, ,..:,,,.  </tspan>
+  <tspan x="26" y="58.8">,;11;iittii;;:,,,,,..    .  .    ..       ..    :;  ,..,:i;., </tspan>
+  <tspan x="26" y="70.2">::;;:i111111;,,,::,...,,,,..,,,  ...,:,,,...    1i      .   .,</tspan>
+  <tspan x="26" y="81.6">;::t;:;;;it1;.i1,,..  .,,:;:.,:i;::f@0;,,.,..    .     .,:,:;i</tspan>
+  <tspan x="26" y="93">,ifGf1ittitt1:if:.,,. ,,:1t;. iLf1i8@8CL. ,;:   ,,. . .,.   ,;</tspan>
+  <tspan x="26" y="104.4">11i;1111tt1t11Lt:,;;.....,,:::,,fi;;iitf1.,1,   ,,,,;:.   .,.:</tspan>
+  <tspan x="26" y="115.8">;;.,..:;;iti1fCf1;i;,.. ..,;;ii;1:,:,;:iL:,1:,.,::..::    ....</tspan>
+  <tspan x="26" y="127.2">i; .,.:;;;;i1111i;;:,.   ,:11tC,:,..11.,,i11;:;:    ,:,,,.   .</tspan>
+  <tspan x="26" y="138.6">11.,;:i;;;ii11ii1ii;;,, .:;;;1i;iii1f, .,i;,,:;;:,.,.,.:i1:;1t</tspan>
+  <tspan x="26" y="150">:: .,.::..,,::ittt11Lftiit;1tti..:i1i:,.:;:,;;iiiii:. ..;;::;;</tspan>
+  <tspan x="26" y="161.4">.   :,::::;;:itt11tttLLi1ftGC1;,:1itt1ti;:.,i;i;;:;ii,. .. .,,</tspan>
+  <tspan x="26" y="172.8">,..:;:1LCCCLfGCLLLLLLLLitttLf10LL8G1tffff1;:;;,... ::,..   . .</tspan>
+  <tspan x="26" y="184.2">;;:;:;i::ittii111111fftftfLLLCG1Lf8CLLLCLLLLLt      .  if:.:.:</tspan>
+  <tspan x="26" y="195.6">,:,,:::,,,i111iiiiiii;it1i1i1GGfGL8Cttttttt1i,..       ,   :;i</tspan>
+  <tspan x="26" y="207">:;:;;11111LLCCGCLCCGCf1ttiiiiifttLCtffftfLfLL1i,,..   ......:;</tspan>
+  <tspan x="26" y="218.4">,,,,:fCCCCCCfffi;i1tttLCCfLCLtfffCCGG00C88CfLLf,1Gf1;.....,:;i</tspan>
+  <tspan x="26" y="229.8">... ,ffffffftftiiiiiii;;ttfLLLCLCGG880Lf1ii1111ii1fLCi ...,:;i</tspan>
+  <tspan x="26" y="241.2">,::;1fffffffffLfttt1t111i;tCGCf1fff0@8t1ttttttttttffLi ...,i1i</tspan>
+  <tspan x="26" y="252.6">,::;tfLffffffLffftffffftftCGGCL1fCG088fCLLLCLtttttttfi  ,:f0G0</tspan>
+  <tspan x="26" y="264">:;::1fffLLLffttttt11111111C0GCCCGGG8@GtLffLLfffftttff;.i11fffL</tspan>
+  <tspan x="26" y="275.4">LCLLftttft1ttttttt11111111GG0GGCCG0@@Ltffffffftftttffi,;i1tfLL</tspan>
+  <tspan x="26" y="286.8">088@Cfftft1tt111ttt11111iitLLCLtffL0@ttfffffffffttftfLCLLLLCCG</tspan>
+  <tspan x="26" y="298.2">@@@@88@@88@@01i1800000GGGG1:::,,;:,tCLCCLLttfffffffffC0GGGGGG0</tspan>
+  <tspan x="26" y="309.6">@@@@@@@@@@@@Giif@@@@@@88@8ii11;.,,:;it0@0011fLGCCCC08800000008</tspan>
+  <tspan x="26" y="321">@@@@888@8888C11f8000000088tLGf1: ,i1t1L800t1tLGGCCCCG00000GG08</tspan>
+  <tspan x="26" y="332.4">@@000000000G088000GGCfffffti1i1i .i111fGCGCLLCGCCCGGGCG8800GG0</tspan>
+  <tspan x="26" y="343.8">G0G00000000000080000800GLf1;;;i1 ;1;;1CCLLLCGGGGGGGGGGGGG00008</tspan>
+  <tspan x="26" y="355.2">CGLLCCLCCCLLCCCCCGGGGGG0L1;t00@Cf@@G11LLLLLG0000000000GGGGGGG0</tspan>
+  <tspan x="26" y="366.6">iiiiiiiiiiiiii111t111111;:;8@@80@@@@L1ttttffLLLLCCCCCGGGGGGG08</tspan>
+  <tspan x="26" y="378">fLftffft;;;:;,,;ttttt11111iG8GG@@@@Li11iiiiiii1iiii1i1111t11L@</tspan>
+  <tspan x="26" y="389.4">CCfttLffi;;,1: .:;111tffLCC08G@@@@0CGCLfti.,f;:i;tLLffLLftf1L8</tspan>
+  <tspan x="26" y="400.8">CCfttftti;;,1f1;:,,....,;i;;i8@@G11ii;;:;::1f,:iiCLLfffLCCCCCG</tspan>
+  <tspan x="26" y="412.2">CCtt1ttt1;i:1ffttfft1ii;;;..,10G;;;;:itttfLLt,;;1LLttttttffffL</tspan>
+  <tspan x="26" y="423.6">ft1i11111;;:it111111:..  ..18C;1:;;;;;;;;tLL1:i;fLLCffftfft1fL</tspan>
+  <tspan x="26" y="435">LCLLLLLLf;;;tLfffftt1;;,..,;i1,,;;;:,,::,tLf1;iifLLCLfffffftfL</tspan>
 </text>
-<text x="425" y="52" xml:space="preserve">
-  <tspan x="425" y="52" class="hdr">NgLoc1207@github</tspan><tspan class="sep"> ────────────────────────────────────────</tspan>
-  <tspan x="425" y="78" class="key">. Role:</tspan><tspan class="dot"> ...................... </tspan><tspan class="ok">Fake Dev (99% Ctrl+C &amp; Ctrl+V)</tspan>
-  <tspan x="425" y="100" class="key">. Alias:</tspan><tspan class="dot"> ..................... </tspan><tspan class="val">Loc Prime • Nguyễn Hữu Lộc</tspan>
-  <tspan x="425" y="122" class="key">. Uptime:</tspan><tspan class="dot"> .................... </tspan><tspan class="val">2 years, 6 months (GMT+7)</tspan>
-  <tspan x="425" y="144" class="key">. Host:</tspan><tspan class="dot"> ...................... </tspan><tspan class="val">Việt Nam • Terminal Dweller</tspan>
-  <tspan x="425" y="166" class="key">. Languages:</tspan><tspan class="dot"> ................. </tspan><tspan class="val">JS, TS, C++, Python, HTML/CSS</tspan>
-  <tspan x="425" y="188" class="key">. Core.Skills:</tspan><tspan class="dot"> ............... </tspan><tspan class="val">Ctrl+C, Ctrl+V, AI Prompt, F5</tspan>
-  <tspan x="425" y="210" class="key">. Bug.Strategy:</tspan><tspan class="dot"> .............. </tspan><tspan class="val">Delete the line that errors</tspan>
-  <tspan x="425" y="232" class="key">. Sleep.Schedule:</tspan><tspan class="dot"> ............ </tspan><tspan class="val">404 Not Found (Coffee: ∞)</tspan>
-  <tspan x="425" y="274" class="hdr">Contact</tspan><tspan class="sep"> ─────────────────────────────────────────────────</tspan>
-  <tspan x="425" y="300" class="key">. Portfolio:</tspan><tspan class="dot"> ................. </tspan><tspan class="val">locnguyen1207.vercel.app</tspan>
-  <tspan x="425" y="322" class="key">. GitHub:</tspan><tspan class="dot"> .................... </tspan><tspan class="val">github.com/NgLoc1207</tspan>
-  <tspan x="425" y="344" class="key">. Discord:</tspan><tspan class="dot"> ................... </tspan><tspan class="val">locnguyen1207 (NPC Của Loc)</tspan>
-  <tspan x="425" y="366" class="key">. TikTok:</tspan><tspan class="dot"> .................... </tspan><tspan class="val">@nghuuloc1207</tspan>
-  <tspan x="425" y="408" class="hdr">GitHub Stats</tspan><tspan class="sep"> ────────────────────────────────────────────</tspan>
-  <tspan x="425" y="434" class="key">. Repos:</tspan><tspan class="dot"> ........ </tspan><tspan class="val">6</tspan><tspan class="sep">  |  </tspan><tspan class="key">. Status:</tspan><tspan class="dot"> ........... </tspan><tspan class="ok">Fake Dev Pro</tspan>
-  <tspan x="425" y="456" class="key">. Commits:</tspan><tspan class="dot"> .... </tspan><tspan class="val">10+</tspan><tspan class="sep">  |  </tspan><tspan class="key">. Motto:</tspan><tspan class="dot"> ........ </tspan><tspan class="val">Works On My PC</tspan>
-  <tspan x="425" y="486" class="dot">─────────────────────────────────────────────────────────</tspan>
+<text x="430" y="44" xml:space="preserve">
+  <tspan x="430" y="44" class="hdr">NgLoc1207@github</tspan><tspan class="sep"> ─────────────────────────────────────────</tspan>
+  <tspan x="430" y="68" class="key">. Role:</tspan><tspan class="dot"> ................... </tspan><tspan class="ok">Fake Dev (99% Ctrl+C &amp; Ctrl+V)</tspan>
+  <tspan x="430" y="89" class="key">. Alias:</tspan><tspan class="dot"> ...................... </tspan><tspan class="val">Loc Prime • Nguyễn Hữu Lộc</tspan>
+  <tspan x="430" y="110" class="key">. Uptime:</tspan><tspan class="dot"> ...................... </tspan><tspan class="val">2 years, 6 months (GMT+7)</tspan>
+  <tspan x="430" y="131" class="key">. Host:</tspan><tspan class="dot"> ...................... </tspan><tspan class="val">Việt Nam • Terminal Dweller</tspan>
+  <tspan x="430" y="152" class="key">. Languages:</tspan><tspan class="dot"> ............... </tspan><tspan class="val">JS, TS, C++, Python, HTML/CSS</tspan>
+  <tspan x="430" y="173" class="key">. Core.Skills:</tspan><tspan class="dot"> ............. </tspan><tspan class="val">Ctrl+C, Ctrl+V, AI Prompt, F5</tspan>
+  <tspan x="430" y="194" class="key">. Bug.Strategy:</tspan><tspan class="dot"> .............. </tspan><tspan class="val">Delete the line that errors</tspan>
+  <tspan x="430" y="215" class="key">. Sleep.Schedule:</tspan><tspan class="dot"> .............. </tspan><tspan class="val">404 Not Found (Coffee: ∞)</tspan>
+  <tspan x="430" y="250" class="hdr">Contact</tspan><tspan class="sep"> ──────────────────────────────────────────────────</tspan>
+  <tspan x="430" y="274" class="key">. Portfolio:</tspan><tspan class="dot"> .................... </tspan><tspan class="val">locnguyen1207.vercel.app</tspan>
+  <tspan x="430" y="295" class="key">. GitHub:</tspan><tspan class="dot"> ........................... </tspan><tspan class="val">github.com/NgLoc1207</tspan>
+  <tspan x="430" y="316" class="key">. Discord:</tspan><tspan class="dot"> ................................ </tspan><tspan class="val">@locnguyen1207</tspan>
+  <tspan x="430" y="337" class="key">. TikTok:</tspan><tspan class="dot"> .................................. </tspan><tspan class="val">@nghuuloc1207</tspan>
+  <tspan x="430" y="372" class="hdr">GitHub Stats</tspan><tspan class="sep"> ─────────────────────────────────────────────</tspan>
+  <tspan x="430" y="396" class="key">. Repos:</tspan><tspan class="dot"> ............... </tspan><tspan class="val">6</tspan><tspan class="sep">  |  </tspan><tspan class="key">. Status:</tspan><tspan class="dot"> .... </tspan><tspan class="ok">Fake Dev Pro</tspan>
+  <tspan x="430" y="417" class="key">. Commits:</tspan><tspan class="dot"> ........... </tspan><tspan class="val">65+</tspan><tspan class="sep">  |  </tspan><tspan class="key">. Motto:</tspan><tspan class="dot"> ... </tspan><tspan class="val">Works On My PC</tspan>
 </text>
 </svg>
